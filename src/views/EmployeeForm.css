@@ -1,0 +1,36 @@
+.container {
+  width: 1024px;
+  margin: auto;
+  font-family: Arial;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+}
+
+button {
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+table, th, td {
+  border: 1px solid black;
+  padding: 4px 16px;
+}
+
+th, td {
+  padding: 8px;
+}
+
+.button-big {
+  padding: 8px 16px;
+}
+
+.button-small {
+  padding: 4px 8px;
+}

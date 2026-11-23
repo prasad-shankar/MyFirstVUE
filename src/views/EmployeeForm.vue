@@ -1,10 +1,12 @@
 
 <script setup>
 import { ref, computed, onMounted } from 'vue'
-import { useEmployeeStore } from '../stores/employeeStore'
+import { useEmployeeStore } from '../stores/employeeStore.js'
 
-import EmployeeInput from './EmployeeInput.vue'
-import EmployeeList from './EmployeeList.vue'
+import EmployeeInput from '../components/EmployeeInput.vue'
+import EmployeeList from '../components/EmployeeList.vue'
+import Summary from '../components/Summary.vue'
+import './EmployeeForm.css'
 
 const employeeStore = useEmployeeStore()
 
@@ -56,47 +58,12 @@ onMounted(() => {
       :employees="filteredEmployees"
       :loading="employeeStore.loading"
       :error="employeeStore.error"
-      :total-employees="employeeStore.totalEmployees"
       @delete-employee="deleteEmployee"
+    />
+
+    <Summary
+      :total-employees="employeeStore.totalEmployees"
+      :count-by-profile="employeeStore.countByProfile"
     />
   </div>
 </template>
-
-<style>
-.container {
-  width: 1024px;
-  margin: auto;
-  font-family: Arial;
-}
-
-input {
-  margin: 5px;
-  padding: 8px;
-}
-
-button {
-  margin-left: 10px;
-  cursor: pointer;
-}
-
-table {
-  border-collapse: collapse;
-}
-
-table, th, td {
-  border: 1px solid black;
-  padding: 4px 16px;
-}
-
-th, td {
-  padding: 8px;
-}
-
-.button-big {
-  padding: 8px 16px;
-}
-
-.button-small {
-  padding: 4px 8px;
-}
-</style>

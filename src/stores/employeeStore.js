@@ -2,6 +2,8 @@ import { defineStore } from 'pinia'
 
 const API_URL = 'http://localhost:3000/employees'
 
+// https://jsonplaceholder.typicode.com/users
+
 export const useEmployeeStore = defineStore('employee', {
   state: () => ({
     employees: [],
@@ -10,7 +12,8 @@ export const useEmployeeStore = defineStore('employee', {
   }),
 
   getters: {
-    totalEmployees: (state) => state.employees.length
+    totalEmployees: (state) => state.employees.length,
+    countByProfile: (state) => (profile) => state.employees.filter(emp => emp.department === profile).length
   },
 
   actions: {

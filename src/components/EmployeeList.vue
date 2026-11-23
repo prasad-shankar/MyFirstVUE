@@ -7,7 +7,6 @@ defineProps({
   },
   loading: Boolean,
   error: String,
-  totalEmployees: Number
 })
 
 const emit = defineEmits(['delete-employee'])
@@ -49,6 +48,4 @@ const emit = defineEmits(['delete-employee'])
       </tr>
     </tbody>
   </table>
-
-  <p>Total Employees: {{ totalEmployees }}</p>
 </template>
