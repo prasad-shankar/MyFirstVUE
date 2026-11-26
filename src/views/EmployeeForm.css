@@ -9,6 +9,11 @@ input {
   padding: 8px;
 }
 
+select {
+  margin: 5px;
+  padding: 8px;
+}
+
 button {
   margin-left: 10px;
   cursor: pointer;
@@ -33,4 +38,18 @@ th, td {
 
 .button-small {
   padding: 4px 8px;
+}
+
+.search-form-label {
+  float: left;
+  margin-right: 10px;
+}
+
+.summary-form-label {
+  float: left;
+  margin-right: 24px;
+}
+
+.summary-h3 {
+  margin-bottom: 0;
 }

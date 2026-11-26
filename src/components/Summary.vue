@@ -6,12 +6,13 @@ defineProps({
   countByProfile: Function,
 })
 
+
 </script>
 
 <template>
-  <h3>Summary</h3>
-  <p>Total Employees: {{ totalEmployees }}</p>
-  <p>Total QA: {{ countByProfile(PROFILES.QA) }}</p>
-  <p>Total UI Development: {{ countByProfile(PROFILES.UI) }}</p>
-  <p>Total HR: {{ countByProfile(PROFILES.HR) }}</p>
+  <h3 class="summary-h3">Summary</h3>
+  <p class="summary-form-label">Total Employees: <b>{{ totalEmployees }}</b></p>
+  <p class="summary-form-label">Total QA: <b>{{ countByProfile(PROFILES.QA) }}</b></p>
+  <p class="summary-form-label">Total UI Development: <b>{{ countByProfile(PROFILES.UI) }}</b></p>
+  <p class="summary-form-label">Total HR: <b>{{ countByProfile(PROFILES.HR) }}</b></p>
 </template>

@@ -34,7 +34,13 @@ const submitEmployee = () => {
 <template>
   <div class="form-section">
     <input v-model="employee.name" placeholder="Employee Name" />
-    <input v-model="employee.department" placeholder="Department" />
+    <select v-model="employee.department">
+      <option value="">Select Department</option>
+      <option value="QA">QA</option>
+      <option value="UI">UI Development</option>
+      <option value="HR">HR</option>
+    </select>
+    
     <input
       v-model.number="employee.salary"
       type="number"
